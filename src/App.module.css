@@ -1,0 +1,20 @@
+body {
+    background-color: var(--cor-fundo);
+}
+
+.container {
+    max-width: 1000px;
+}
+
+.calcCorpo {
+    padding: 30px;
+}
+
+:root {
+    --cor-fundo:rgb(247, 248, 252);
+    --cor-magreza: rgb(255, 57, 31);
+    --cor-normal: rgb(21, 177, 21);
+    --cor-sobrepeso: rgb(248, 185, 13);
+    --cor-obesidade: rgb(255, 57, 31);
+    --cor-padrao: rgb(47, 124, 240);
+}
